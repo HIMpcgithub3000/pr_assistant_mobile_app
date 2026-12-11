@@ -1,0 +1,24 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Local configuration & SDK paths
+local.properties
+
+# Kotlin & IDE
+.kotlin/
+.idea/
+*.iml
+out/
+
+# Crash / heap dumps & OS artifacts
+*.hprof
+*.log
+.DS_Store
+Thumbs.db
